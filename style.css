@@ -39,6 +39,14 @@ section {
     text-align: center;
     padding: 100px 10%;
 }
+#home img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #14213d;
+    margin-bottom: 20px;
+}
 
 #home h1 {
     font-size: 40px;
@@ -62,5 +70,53 @@ footer {
     text-align: center;
     padding: 20px;
 }
+
+/* Projects Section */
+
+#projects {
+    text-align: center;
+}
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.project-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.project-card h3 {
+    color: #14213d;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    font-size: 15px;
+}
+
+.project-card span {
+    display: inline-block;
+    background-color: #e5ecf6;
+    color: #14213d;
+    padding: 6px 12px;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 600px) {
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+}
+
 
 
