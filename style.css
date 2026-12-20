@@ -1,0 +1,66 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navigation */
+header {
+    background-color: #14213d;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+/* Sections */
+section {
+    padding: 60px 10%;
+}
+
+#home {
+    background-color: #e5ecf6;
+    text-align: center;
+    padding: 100px 10%;
+}
+
+#home h1 {
+    font-size: 40px;
+    color: #14213d;
+}
+
+h2 {
+    color: #14213d;
+    margin-bottom: 20px;
+}
+
+/* Skills */
+ul {
+    padding-left: 25px;
+}
+
+/* Footer */
+footer {
+    background-color: #14213d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
